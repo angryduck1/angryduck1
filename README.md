@@ -7,8 +7,8 @@ I'm into backend, low-level development, ml inferences and emulators of old CPUs
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)
 
 ## 🛠️ Projects
+- 🪨 [**std-llama2**](https://github.com/angryduck1/std-llama2): llama2c llm inference, but rewritten in c++ with std::simd.
 - 🔐 [**E2EMes**](https://github.com/angryduck1/E2EMes): E2E-encrypted messenger in C++ (Boost.Asio, libsodium, Redis), also rewritten in Go
 - 🎮 [**MagicDuckLandReborn**](https://github.com/angryduck1/MagicDuckLandReborn): private game server in C++
 - 🇻 [**vdb**](https://github.com/angryduck1/vdb): financial powerful data engine built in Rust.
 - 🕹️ [**i386emu**](https://github.com/angryduck1/i386emu) · [**MOS-6502**](https://github.com/angryduck1/MOS-6502-Emulator) · [**Intel4040**](https://github.com/angryduck1/Intel4040): CPU emulators
-- 🪨 [**cavetool**](https://github.com/angryduck1/cavetool): Go CLI that saves tokens with local LLMs
